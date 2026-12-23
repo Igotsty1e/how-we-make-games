@@ -5,7 +5,7 @@ publish my game on itch.io." The agent asks about the game, checks the build if 
 of the page, explains which pictures you need, and gives you a list for the launch day. You press the buttons on itch.io
 yourself.
 
-Facts checked on 24 December 2026 against the itch.io documentation. The story behind the file, with real numbers from
+Facts checked on 24 December 2026 against the itch.io documentation, forum answers and our own measurements. The story behind the file, with real numbers from
 our own game: https://actuallyshipped.com/en/articles/publish-game-on-itch-io/
 
 Everything below is for the agent.
@@ -14,7 +14,7 @@ Everything below is for the agent.
 
 ## Rules
 
-1. Talk to the person in the language they write in, and write the hand-over document in it too. The texts for the page
+1. Talk to the person in the language they write in, and write the handoff document in it too. The texts for the page
    are in English unless they ask for something else. Offer a second language only if the game has it.
 2. Read before you ask. If you can see the project, read its README, design notes, texts and build settings first, and
    ask only about what you could not find.
@@ -25,8 +25,8 @@ Everything below is for the agent.
    visibility, the price or the messages. Prepare the text and the commands. If you control a browser and they ask you to
    fill in the form, stop before Save and show what you entered.
 6. Do not ask for passwords, payment details or tax data.
-7. When you give advice, say which kind it is: **documented** by itch.io, **common advice** from developers, or **my
-   opinion**. The table "Popular claims" shows where the best known ones belong.
+7. When you give advice, say which kind it is: **documented** by itch.io, **measured by us** on one game or one day, **common
+   advice** from developers, or **my opinion**. The table "Popular claims" shows where the best known ones belong.
 8. Before you quote a limit, a fee or a rule, open its page from "Sources" if you have internet access. If you do not,
    say that it was last checked on 24 December 2026.
 
@@ -43,7 +43,7 @@ Find out or ask, a few questions at a time:
 - Is it free, paid or open to donations? Is it the person's first paid project on itch.io?
 - Was generative AI used for code, graphics, sound or text?
 - Is there violence, sexual content or anything else that needs a label?
-- Who made the music, fonts, art and other borrowed parts, and does the licence allow sharing them and ask for a credit?
+- Who made the music, fonts, art and other borrowed parts, and does the license allow sharing them and ask for a credit?
 - What must stay a secret? Texts, screenshots and GIFs must not give away a twist or the ending.
 - Where can the person tell people about the release: a chat, a channel, social networks, friends, a forum?
 
@@ -81,7 +81,7 @@ was tested there. A browser build gets none of these marks (**documented**).
 | Path with file name | 240 characters |
 | Format | a ZIP with `index.html` at the top level, or one HTML file that holds the whole game; no RAR, 7z or tar.gz |
 
-If you have a shell, make a new ZIP from inside the build folder. Do not add to an old archive: files that you removed
+If you have a shell, make a new ZIP. Run this from the folder that contains `build`, your exported game. Do not add to an old archive: files that you removed
 from the build would stay in it.
 
 ```bash
@@ -127,7 +127,7 @@ result:
 - A path from the root (it starts with `/`) breaks on itch.io when it points to a file of the build, because the game runs
   in a subfolder. Set a relative base
   in the bundler, for example `base: './'` in Vite. A path on a server that the game really calls is fine.
-- Everything the game loads from another server must use HTTPS. Links in licences and comments are harmless.
+- Everything the game loads from another server must use HTTPS. Links in licenses and comments are harmless.
 - File names are case-sensitive on itch.io, so `Hero.png` and `hero.png` are two files.
 - Too many files or too big: first pack images into atlases, join small files and compress. Then ask itch.io support for
   a higher limit. Keeping files on another server is the last choice: somebody has to keep it running over
@@ -148,11 +148,11 @@ open the game fullscreen (**documented**).
 **The real test.** The person tests the uploaded build on every device and system that the page promises. A browser game
 is played right on the draft page, and friends can play it through the secret link. A downloadable game cannot be
 downloaded from a draft by other people: for them the page is set to Restricted, and they get download keys
-(**documented**). Until they have done it, write "not done" in the hand-over document.
+(**documented**). Until they have done it, write "not done" in the handoff document.
 
 ## Step 4. Write the page
 
-The form in December 2026, from top to bottom. Use this order in the hand-over document. If the form looks different
+The form in December 2026, from top to bottom. Use this order in the handoff document. If the form looks different
 now, follow the form.
 
 1. Title
@@ -177,18 +177,21 @@ and say which one you would take and why. One common word or one letter is hard 
 (**documented**). Look for other games with the same name on itch.io and on the web.
 
 **Short description.** Offer three. One line about what the player does, starting with verbs or with the player's role.
-Keep it under about 80 characters, because lists cut long lines (**my opinion**). Leave out "unique", "exciting" and
-"immersive".
+Aim for 35 characters or fewer: on 24 December 2026 a list by tag on a computer showed 35 to 39 characters and cut the
+rest with "…" (**measured by us**). If a longer line is much better, put the important words first. Leave out "unique",
+"exciting" and "immersive".
 
-**Release status.** What is true today: released, in development, on hold, cancelled or a prototype.
+**Release status.** What is true today: released, in development, on hold, canceled or a prototype.
 
 **Genre and tags.** One genre and up to ten tags, and there is no need to use all ten. Prefer the tags itch.io suggests:
 the person sees them while typing in the field and you do not, so ask them to compare. No synonyms, no name of the game
 or the author, nothing that Metadata already says, nothing unrelated. False tags can remove the page from the lists
-(**documented**). Mix broad tags with narrow ones (**common advice**). For each tag open
+(**documented**). Mix broad tags with narrow ones (**common advice**).
+An example of why: on one day our game was 2nd of 51 under `bank`, 5th of 265 under `finance` and below 216th of 14,872
+under `management`, and a page of a list holds 36 games (**measured by us**). For each tag open
 `https://itch.io/games/tag-<tag>` and see what kind of games people find there. If they are nothing like this one, the
-tag is wrong, whatever its size. The number of games is in the element with the class `game_count`. Give a table: tag,
-number of games, why it fits. If you cannot open the site, leave the numbers out and say so.
+tag is wrong, whatever its size. The number of games is in the element with the class `game_count`. Put a table into the
+handoff document: tag, number of games, why it fits. If you cannot open the site, leave the numbers out and say so.
 
 **Description.** In this order:
 
@@ -227,18 +230,19 @@ Describe each picture that is needed. Do not generate or edit pictures unless th
 picture what the game does not have, and do not pass off generated images as screenshots.
 
 - **Cover:** 630×500 (at least 315×250, the same proportions). One subject, one action, the name large enough to read.
-  Test: shrink it to about 200 pixels wide and ask somebody what the game is about. A GIF is allowed; no flashing.
+  Test: shrink it to 237 pixels wide, its size in a list on a computer with a window 1280 pixels wide (**measured by us**), then to half of that, and ask somebody what the game is about. A GIF is allowed; no flashing.
 - **Screenshots:** three to five real ones, different situations, with the interface visible. The first one shows what
   the player does most of the time.
 - **Pictures in the description:** a browser game needs them, because its page hides the screenshots by default. The
   other way is Edit theme → Layout → Screenshots: Sidebar (**documented**).
-- **Theme:** background, text, links, buttons and font in the colours of the game. Text must stay readable. A banner
+- **Theme:** background, text, links, buttons and font in the colors of the game. Text must stay readable. A banner
   replaces the title at the top of the page.
 
 ## Step 6. Check before publishing
 
-The first publication is the only chance to appear at the top of Most Recent (**documented**), and a delay in indexing
-can make even that smaller. So finish the page in Draft. Go through the list with the person and say what is missing:
+The place in Most Recent counts from the moment of publication, and itch.io does not change that date later
+(**documented**). A new build does not move the game back up, and a major update does so only if it is accepted (Step 9).
+So finish the page in Draft. Go through the list with the person and say what is missing:
 
 - [ ] the uploaded build was tested on every device and system that is promised, a browser game on the draft page itself
 - [ ] title, address, short description, cover, screenshots, description, tags, metadata, AI disclosure
@@ -246,7 +250,7 @@ can make even that smaller. So finish the page in Draft. Go through the list wit
 - [ ] links work, including `/rate` and the contact
 - [ ] price and payments are as the person decided
 - [ ] credits for borrowed music, fonts and art; a content warning if the game needs one
-- [ ] a privacy notice, if the game sends anything anywhere
+- [ ] a privacy notice, if the data that the game collects requires one
 - [ ] "Disable new downloads & purchases" and "Unlisted in search & browse" are off
 - [ ] somebody who has never seen the game opened the secret link and could say what it is about
 - [ ] the list of places for the announcement is ready, with a text for each
@@ -258,14 +262,17 @@ can make even that smaller. So finish the page in Draft. Go through the list wit
    its rules. On itch.io the place is the board "Release announcements"; advertising in other games' comments is
    forbidden (**documented**).
 3. After an hour they search for the full title. If it is missing after a day, check the requirements (Public, a cover,
-   something playable, no access limits) and write to itch.io support. Never delete and recreate the page, and never open
+   something playable, no access limits) and write to itch.io support. A new
+   seller's first paid project may wait a few business days longer. Never delete and recreate the page, and never open
    a second account for this: the account can lose its place in search and browse (**documented**).
 4. They answer comments, and look for waiting ones in Edit game → More → Edit comments → Pending.
 
 ## Step 8. Read the numbers after a week
 
 Ask for a screenshot of the Analytics tab. Impressions and CTR cover the last seven days, the other numbers are totals.
-An impression is counted each time itch.io shows the title and the cover to somebody.
+The tab does not show how long people play or whether they return; that needs statistics inside the game.
+An impression is counted each time itch.io shows the title and the cover to somebody. CTR, the click-through rate, is the
+share of impressions that ended with a click.
 
 - `impressions × CTR ÷ 100` = about how many visits those impressions brought. Compare it with the views only while the
   page is younger than seven days; later the periods are different. The rest may come from outside or from other pages
@@ -286,7 +293,7 @@ change at a time and write down its date, otherwise nobody will know what helped
 ## Step 9. Updates
 
 The person uploads the new ZIP to the same page and deletes the old one, or uses butler
-(https://itch.io/docs/butler/installing.html), itch.io's command line tool:
+(https://itch.io/docs/butler/installing.html), itch.io's command line tool. This is the command for a browser game:
 
 ```bash
 butler login
@@ -300,22 +307,26 @@ in the browser on the Edit game page.
 - The publish date does not change (**documented**).
 - Write a devlog: what is new for the player, with a picture. Devlogs reach followers and "may contribute" to ranking
   (**documented**).
-- "Major update" is for a real one. Sources contradict each other. A blog, retelling the founder, says that it counts at
-  most once in 30 days and is not approved by hand. A forum moderator says that the staff review each one. Do not promise
-  an effect.
+- A new build without such a post does not move the game in Most Recent (**measured by us** on one game).
+- A devlog post marked as a major update can put the game back among the newest ones in Most Recent. A forum moderator
+  calls it the official way and says that the staff review each post and do not approve all of them. A blog that quotes
+  the founder of itch.io says it works at most once in 30 days and is not approved by hand. We saw it work for other
+  games on 24 December 2026. Suggest it when the release really changes the game, and do not promise an effect.
+- The general Most Recent list moves fast: when we looked, its first page covered about 15 minutes. Under narrow
+  tags the game usually stays visible longer.
 
 ## Popular claims
 
 | Claim | Status on 24 December 2026 |
 |---|---|
-| The top of Most Recent is available once | documented |
+| The top of Most Recent is available once | not quite: the publish date never changes (documented), but an accepted major update can bring the game back |
 | Tags and page text help in search | false; tags work on browse pages |
 | Visits and activity from outside can help in browse | documented, without numbers |
 | Devlogs help ranking | documented as "may contribute" |
 | Good CTR is 2–5 % | from XK's guide, no official figure found |
-| About 100 clicks lead to New & Popular | no source found |
-| Best time is 14:00–20:00 Central European Time | no source found |
-| A click from a new user is worth a hundred | no source found |
+| About 100 clicks lead to New & Popular | from XK's guide, no official confirmation found |
+| Best time is 14:00–20:00 Central European Time | from XK's guide, no official confirmation found |
+| A click from a new user is worth a hundred | from XK's guide, no official confirmation found |
 
 ## What to hand over
 
@@ -342,8 +353,9 @@ One document, in this order, ready for copying:
 - Butler: https://itch.io/docs/butler/pushing.html
 - Impressions and CTR: https://itch.io/t/206803/what-are-impressions-in-the-analytics
 - Survey of 169 developers: https://howtomarketagame.com/2025/05/12/benchmark-itch-io-traffic/
-- Major updates: https://itch.io/t/6486512/major-update-feature-not-working and
+- Major updates: https://itch.io/t/2589000/how-to-give-game-a-boost-when-making-a-major-update,
+  https://itch.io/t/6486512/major-update-feature-not-working and
   https://musehuntersblog.leaflet.pub/3mm3shn7kjs2h
 - The claims in the table come from XK's video guide: https://www.youtube.com/watch?v=CZLgSHQSVc4
 
-MIT licence. Made by Actually Shipped.
+MIT license. Made by Actually Shipped.
